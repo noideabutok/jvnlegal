@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Johnny Velázquez Navarro, Esq.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Johnny Velázquez Navarro, Esq. Attorney at Law & Notary Public. Página en construcción.">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231e3a8a'/%3E%3Ctext x='31' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='25' fill='%23fff'%3EJVN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Marcellus&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0a1628;--gold:#b08a3e;--cream:#f5f1e8;--muted:rgba(10,22,40,.72);--serif:'Cormorant Garamond','Times New Roman',serif}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{font:400 16px/1.6 Inter,-apple-system,sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+main{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:clamp(64px,9vw,120px) clamp(40px,8vw,112px);background:repeating-linear-gradient(45deg,transparent 0 100px,rgba(10,22,40,.02) 100px 101px),radial-gradient(ellipse at 20% 30%,rgba(176,138,62,.07),transparent 50%),linear-gradient(180deg,var(--cream),#fff)}
+.frame{position:absolute;inset:clamp(18px,3.5vw,48px);border:1px solid rgba(10,22,40,.08);pointer-events:none}
+.frame::before,.frame::after{content:'';position:absolute;width:22px;height:22px;border:1px solid var(--gold)}
+.frame::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.frame::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.in{position:relative;width:100%;max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.role{display:flex;align-items:center;gap:14px;font-size:14px;letter-spacing:.04em;margin-bottom:26px}
+.role::before{content:'';flex:none;width:36px;height:1px;background:var(--gold)}
+h1{font:500 clamp(46px,7vw,92px)/1.02 var(--serif);letter-spacing:-.015em}
+h1 em{display:block;font-weight:400;color:var(--gold)}
+.sub{font:italic 400 clamp(20px,2vw,23px)/1.45 var(--serif);color:var(--muted);max-width:500px;margin:26px 0 36px}
+a.btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:12px 28px;background:var(--ink);color:var(--cream);border:1px solid var(--ink);border-radius:2px;font-weight:500;text-decoration:none;transition:background .3s,color .3s}
+a.btn:hover{background:transparent;color:var(--ink)}
+a.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;flex:none}
+.go{margin-top:20px;font-size:15px;color:var(--muted);min-height:44px;display:flex;align-items:center;flex-wrap:wrap;gap:0 14px}
+.go button{font:inherit;color:var(--ink);background:none;border:0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold);min-height:44px;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.seal{width:100%;max-width:440px;justify-self:center;display:block}
+.seal text{font-family:Marcellus,'Times New Roman',serif;fill:var(--ink)}
+@media(prefers-reduced-motion:no-preference){.turn{transform-origin:220px 220px;animation:t 60s linear infinite}}
+@keyframes t{to{transform:rotate(360deg)}}
+@media(max-width:720px){.in{grid-template-columns:minmax(0,1fr)}.seal{max-width:250px;order:-1;justify-self:start}main{padding:52px 36px}}
+</style>
+</head>
+<body>
+<main>
+<div class="frame"></div>
+<div class="in">
+<div>
+<p class="role">Attorney at Law · Notary Public</p>
+<h1>Página en <em>construcción.</em></h1>
+<p class="sub">Estoy preparando este espacio. Mientras tanto, le invito a visitarme en Instagram.</p>
+<a class="btn" href="https://www.instagram.com/lcdo.velazqueznavarro/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>@lcdo.velazqueznavarro</a>
+<p class="go" id="go" hidden><span>Le llevo a Instagram en <span id="n">8</span> segundos.</span><button type="button" id="stay">Quedarme aquí</button></p>
+</div>
+<svg class="seal" viewBox="0 0 440 440" role="img" aria-label="Sello JVN, Johnny Velázquez Navarro, Esquire">
+<defs><path id="a" d="M60,220A160,160 0 0,1 380,220"/><path id="b" d="M50,220A170,170 0 0,0 390,220"/></defs>
+<g fill="none" stroke="#0a1628"><circle class="turn" cx="220" cy="220" r="218" opacity=".35" stroke-width="2" stroke-dasharray="2 9"/><circle cx="220" cy="220" r="196" opacity=".25"/><circle cx="220" cy="220" r="140" opacity=".22" stroke-dasharray="4 4"/></g>
+<g font-size="15" letter-spacing="4.5" text-anchor="middle" opacity=".85"><text><textPath href="#a" startOffset="50%">JOHNNY VELÁZQUEZ NAVARRO</textPath></text><text font-size="13"><textPath href="#b" startOffset="50%">ATTORNEY · NOTARY · ESQUIRE</textPath></text></g>
+<text x="220" y="240" text-anchor="middle" font-size="96" letter-spacing="-2">JVN<tspan fill="#b08a3e">.</tspan></text>
+<path d="M195 268h50" stroke="#b08a3e"/><text x="220" y="294" text-anchor="middle" font-size="15" letter-spacing="2">Esquire</text>
+</svg>
+</div>
+</main>
+<script>
+{
+const go=document.getElementById('go'),n=document.getElementById('n'),url=document.querySelector('a.btn').href;
+const live=/(^|\.)jvnlegal\.com$/.test(location.hostname); // solo redirige en el domain real
+let s=8;go.hidden=false;
+const t=setInterval(()=>{n.textContent=--s;if(s<=0){clearInterval(t);if(live)location.replace(url)}},1000);
+document.getElementById('stay').addEventListener('click',()=>{clearInterval(t);go.hidden=true});
+}
+</script>
+</body>
+</html>
